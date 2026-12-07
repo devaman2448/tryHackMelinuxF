@@ -130,6 +130,4 @@ After completing these lessons, I now understand how to:
 - Search for files using `find`.
 - Search for specific text using `grep`.
 
-## Conclusion
 
-This was my introduction to working with Linux through the terminal. I learned several basic commands and how they are used in everyday Linux tasks. I also understood why knowing these commands is important when learning cybersecurity. I still have more to learn, but this gave me a good starting point.
